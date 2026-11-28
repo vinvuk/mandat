@@ -1,0 +1,21 @@
+{
+  "activeSession": "2026/27",
+  "hero": [
+    { "docCode": "2026/27:AU3" },
+    { "docCode": "2026/27:KU9" },
+    { "docCode": "2026/27:KU6" },
+    { "docCode": "2026/27:FöU2" },
+    { "docCode": "2026/27:KU4" },
+    { "docCode": "1103" }
+  ],
+  "subcards": [
+    { "docCode": "2026/27:CU2" },
+    { "docCode": "2026/27:MJU5" },
+    { "docCode": "2026/27:JuU9" },
+    { "docCode": "2026/27:SkU11" },
+    { "docCode": "2026/27:NU6" },
+    { "docCode": "2026/27:SfU12" },
+    { "docCode": "2026/27:SoU3" },
+    { "docCode": "2026/27:KrU3" }
+  ]
+}
